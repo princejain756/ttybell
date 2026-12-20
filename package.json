@@ -4,7 +4,7 @@
   "description": "Wake up when Claude Code, Codex CLI, or any coding agent stalls on an approval prompt, auth block, or silent hang.",
   "type": "module",
   "bin": {
-    "ttybell": "./bin/ttybell.mjs"
+    "ttybell": "bin/ttybell.mjs"
   },
   "files": [
     "bin",
@@ -29,9 +29,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/princejain756/ttybell.git"
+    "url": "git+https://github.com/princejain756/ttybell.git"
   },
   "engines": {
     "node": ">=20.0.0"
+  },
+  "homepage": "https://github.com/princejain756/ttybell#readme",
+  "bugs": {
+    "url": "https://github.com/princejain756/ttybell/issues"
   }
 }

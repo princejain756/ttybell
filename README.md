@@ -1,5 +1,7 @@
 # ttybell
 
+npm: https://www.npmjs.com/package/ttybell
+
 **Wake up when Claude Code, Codex CLI, or any coding agent stalls on an approval prompt, auth block, or silent hang.**
 
 Zero runtime dependencies. Pure Node.js ESM (`>=20`). Never auto-approves commands.
@@ -10,22 +12,22 @@ You ask an agent to refactor a module or run a long build, walk away for coffee,
 
 ```bash
 # Audit how much wait time you already lost in local Claude Code and Codex logs
-npx --yes github:princejain756/ttybell audit --days 30
+npx -y ttybell audit --days 30
 
 # Live terminal dashboard + native desktop / phone notifications
-npx --yes github:princejain756/ttybell watch --ntfy my-ttybell-topic --sound
+npx -y ttybell watch --ntfy my-ttybell-topic --sound
 
 # Wrap any coding CLI (claude, codex, dsh, aider, cursor-agent) in a transparent PTY
-npx --yes github:princejain756/ttybell wrap --threshold 8 -- claude
+npx -y ttybell wrap --threshold 8 -- claude
 
 # Optional: wire Claude Code native PermissionRequest hooks for ~41 ms alert latency
-npx --yes github:princejain756/ttybell hook install --dry-run
+npx -y ttybell hook install --dry-run
 ```
 
 Or install globally:
 
 ```bash
-npm install -g github:princejain756/ttybell
+npm install -g ttybell
 ```
 
 ## How detection avoids crying wolf
